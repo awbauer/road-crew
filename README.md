@@ -15,7 +15,7 @@ apps (React Native + Expo).
   &nbsp;
   <img src="docs/screenshots/gps-follow.png" width="250" alt="Sequences list following GPS: a green banner shows the current road, with distances to the previous and next sequence">
   &nbsp;
-  <img src="docs/screenshots/sequence-details.png" width="250" alt="Sequence details with direction, town, intersection, distances, rider times, flags and buttons for Apple Maps, Google Maps and Waze">
+    <img src="docs/screenshots/map.png" width="250" alt="Map with the route line, numbered sequence markers and an open popup for sequence 20 showing direction, mileage, rider times and a navigation button">
 </p>
 
 ---
@@ -64,7 +64,7 @@ whole route in your pocket:
   &nbsp;
   <img src="docs/screenshots/sequences.png" width="250" alt="Sequences list for a route, each card showing a direction arrow, number, street, town, rider times and flags">
   &nbsp;
-  <img src="docs/screenshots/map.png" width="250" alt="Map with the route line, numbered sequence markers and an open popup for sequence 20 showing direction, mileage, rider times and a navigation button">
+  <img src="docs/screenshots/sequence-details.png" width="250" alt="Sequence details with direction, town, intersection, distances, rider times, flags and buttons for Apple Maps, Google Maps and Waze">
 </p>
 
 On a tablet or a wide browser window, the **Route** workspace puts the
